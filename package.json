@@ -1,0 +1,42 @@
+{
+  "name": "codemail",
+  "version": "1.0.0",
+  "description": "邮件驱动的AI自动化系统 - 监听邮箱，自动调用AI处理并回复",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop codemail",
+    "pm2:restart": "pm2 restart codemail",
+    "pm2:logs": "pm2 logs codemail"
+  },
+  "keywords": [
+    "email",
+    "ai",
+    "automation",
+    "imap",
+    "smtp",
+    "openai",
+    "anthropic",
+    "ollama"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7",
+    "imapflow": "^1.0.186",
+    "mailparser": "^3.7.2",
+    "marked": "^15.0.7",
+    "nodemailer": "^6.10.0",
+    "openai": "^4.90.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "pm2": "^5.4.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
